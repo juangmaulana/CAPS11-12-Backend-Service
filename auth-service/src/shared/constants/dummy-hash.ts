@@ -1,0 +1,1 @@
+export const DUMMY_HASH = '$2b$10$jj3Tw7TKBw9hEZ.tZpemHe9H9Pz.Oke.niCyzztagM41mjmSaeqV.';
